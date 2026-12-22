@@ -1,8 +1,16 @@
-# React + Vite
+# QuickRide
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A taxi-booking prototype with a Vite and React frontend, a NestJS booking API and MongoDB persistence.
 
-Currently, two official plugins are available:
+## Getting started
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```sh
+npm install
+npm run dev
+```
+
+Start the frontend from the repository root. For the booking API, use a second terminal and follow the [backend setup](backend/README.md), including its MongoDB configuration.
+
+## Checks
+
+Run `npm run build` at the root to build the web client. Run `npm test` from `backend/` for the NestJS unit tests.
